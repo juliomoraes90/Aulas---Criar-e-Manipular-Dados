@@ -40,3 +40,9 @@ print(f'\n\nQuartis: ')
 print(f'Q1: {q1:.2f}')
 print(f'Q2: {q2:.2f}')
 print(f'Q3: {q3:.2f}')
+
+print('\n\nProdutos com mais custos')
+print(df_planilha_de_custos[df_planilha_de_custos['Custo Total (R$)'] > q3])
+
+print('\n\nProdutos com menores custos')
+print(df_planilha_de_custos[df_planilha_de_custos['Custo Total (R$)'] < q1])
